@@ -1,0 +1,14 @@
+{
+  "name": "Earth Climate Detective",
+  "description": "Interactive 3D Earth Climate Detective app featuring planetary climate anomalies, Mann-Kendall trend statistics, and 2000-2040 AI predictive simulation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ],
+  "createdAt": "2026-11-14T10:13:00.000Z",
+  "created_at": "2026-11-14T10:13:00.000Z",
+  "buildDate": "2026-11-15T19:34:00.000Z",
+  "build_at": "2026-11-15T19:34:00.000Z",
+  "releaseDate": "2026-11-15T21:43:00.000Z",
+  "release_date": "2026-11-15T21:43:00.000Z"
+}
