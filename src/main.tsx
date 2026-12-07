@@ -1,5 +1,6 @@
 // These imports bring in React's screen-drawing tool, our main App, the CSS styles,
 // and the three shared wrappers for user accounts, units, and languages.
+import { HashRouter } from 'react-router-dom';
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App.tsx';
@@ -54,7 +55,7 @@ createRoot(document.getElementById('root')!).render(
     <AuthProvider>
       <UnitPreferencesProvider>
         <UnitAndLanguageProvider>
-          <App />
+        <HashRouter></HashRouter>  <App />
         </UnitAndLanguageProvider>
       </UnitPreferencesProvider>
     </AuthProvider>
