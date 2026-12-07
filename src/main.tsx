@@ -55,7 +55,7 @@ createRoot(document.getElementById('root')!).render(
     <AuthProvider>
       <UnitPreferencesProvider>
         <UnitAndLanguageProvider>
-        <HashRouter> <App /> </HashRouter>
+        <HashRouter> </App> </HashRouter>
         </UnitAndLanguageProvider>
       </UnitPreferencesProvider>
     </AuthProvider>
