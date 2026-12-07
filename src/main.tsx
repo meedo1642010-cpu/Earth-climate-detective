@@ -46,15 +46,19 @@ class AppErrorBoundary extends React.Component<
     return this.props.children;
   }
 }
-
-// What this does: Finds the main "root" box in index.html and draws our entire app inside it.
-// On the website: This is what actually makes the whole Earth Climate Detective website appear on screen.
-// Used as: The starting plug that turns on login memory, unit converters (°C/°F), and English/Arabic switching for every page.
 createRoot(document.getElementById('root')!).render(
   <AppErrorBoundary>
     <AuthProvider>
       <UnitPreferencesProvider>
         <UnitAndLanguageProvider>
+          <HashRouter>
+            <App />
+          </HashRouter>
+        </UnitAndLanguageProvider>
+      </UnitPreferencesProvider>
+    </AuthProvider>
+  </AppErrorBoundary>
+);
         <HashRouter> </App> </HashRouter>
         </UnitAndLanguageProvider>
       </UnitPreferencesProvider>
