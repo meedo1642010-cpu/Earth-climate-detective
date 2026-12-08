@@ -1,5 +1,3 @@
-// These imports bring in React's screen-drawing tool, our main App, the CSS styles,
-// and the three shared wrappers for user accounts, units, and languages.
 import { HashRouter } from 'react-router-dom';
 import React from 'react';
 import { createRoot } from 'react-dom/client';
@@ -9,9 +7,6 @@ import { AuthProvider } from './context/AuthContext';
 import { UnitPreferencesProvider } from './context/UnitPreferencesContext';
 import { UnitAndLanguageProvider } from './context/UnitAndLanguageContext';
 
-// What this does: Catches unexpected React startup errors and shows a helpful recovery box instead of a blank screen.
-// On the website: Protects users from ever seeing a silent white screen if a browser feature fails to load.
-// Used as: Safety wrapper around the main application tree.
 class AppErrorBoundary extends React.Component<
   { children: React.ReactNode },
   { hasError: boolean; message: string }
@@ -46,6 +41,7 @@ class AppErrorBoundary extends React.Component<
     return this.props.children;
   }
 }
+
 createRoot(document.getElementById('root')!).render(
   <AppErrorBoundary>
     <AuthProvider>
@@ -54,12 +50,6 @@ createRoot(document.getElementById('root')!).render(
           <HashRouter>
             <App />
           </HashRouter>
-        </UnitAndLanguageProvider>
-      </UnitPreferencesProvider>
-    </AuthProvider>
-  </AppErrorBoundary>
-);
-        <HashRouter> </App> </HashRouter>
         </UnitAndLanguageProvider>
       </UnitPreferencesProvider>
     </AuthProvider>
