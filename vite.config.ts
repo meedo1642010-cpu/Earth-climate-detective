@@ -1,6 +1,6 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
-import path from 'path';
+import path from 'node:path';
 import { defineConfig } from 'vite';
 import { VitePWA } from 'vite-plugin-pwa';
 
@@ -12,12 +12,19 @@ export default defineConfig(() => {
       tailwindcss(),
       VitePWA({
         registerType: 'autoUpdate',
-        includeAssets: ['apple-touch-icon.png', 'icon.svg', 'earth-blue-marble.jpg', 'earth-clouds.jpg', 'earth-night.jpg'],
+        includeAssets: [
+          'apple-touch-icon.png',
+          'icon.svg',
+          'earth-blue-marble.jpg',
+          'earth-clouds.jpg',
+          'earth-night.jpg',
+        ],
         manifest: {
           id: './',
           name: 'Earth Climate Detective',
           short_name: 'Earth Climate Detective',
-          description: 'Interactive 3D Earth Climate Detective app with 2000-2040 AI simulation and bio-social synthesis.',
+          description:
+            'Interactive 3D Earth Climate Detective app with 2000-2040 AI simulation and bio-social synthesis.',
           theme_color: '#020617',
           background_color: '#020617',
           display: 'standalone',
@@ -60,10 +67,7 @@ export default defineConfig(() => {
       },
     },
     server: {
-      // HMR is disabled in AI Studio via DISABLE_HMR env var.
-      // Do not modify—file watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',
-      // Disable file watching when DISABLE_HMR is true to save CPU during agent edits.
       watch: process.env.DISABLE_HMR === 'true' ? null : {},
     },
   };
